@@ -1,5 +1,5 @@
 # Statistical Quality Control Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard)
 
 ## Overview
 This project demonstrates the application of Statistical Process Control (SPC) using Power BI to monitor product quality and analyze customer satisfaction.
